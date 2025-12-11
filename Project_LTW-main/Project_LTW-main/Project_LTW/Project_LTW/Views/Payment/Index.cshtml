@@ -1,0 +1,265 @@
+﻿@using Project_LTW.Models
+@using System.Linq
+@{
+    ViewBag.Title = "Thanh toán";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+  
+    var cart = ViewBag.Cart as List<CartItem>;
+    var user = ViewBag.User as CUSTOMER;
+    var savedAddresses = ViewBag.Addresses as List<ADDRESS>;
+
+
+    decimal total = ViewBag.Total != null ? (decimal)ViewBag.Total : 0;
+    bool hasSavedAddresses = savedAddresses != null && savedAddresses.Any();
+    bool isFirstAddressSelected = hasSavedAddresses;
+}
+
+<div class="container py-5">
+    <h2 class="mb-4 text-center">Thanh toán đơn hàng</h2>
+
+    @if (cart != null && cart.Count > 0)
+    {
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header bg-dark text-white">
+                        <h5 class="mb-0"><i class="bi bi-truck me-2"></i>Thông tin giao hàng</h5>
+                    </div>
+                    <div class="card-body">
+                        @using (Html.BeginForm("Index", "Payment", FormMethod.Post, new { @class = "needs-validation", novalidate = "novalidate" }))
+                        {
+                            @Html.AntiForgeryToken()
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="ShipName" class="form-label">Họ tên người nhận *</label>
+                                    <input type="text" class="form-control" id="ShipName" name="ShipName"
+                                           value="@(user != null ? user.HOTEN : "")" required>
+                                    <div class="invalid-feedback">Vui lòng nhập họ tên</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="ShipPhone" class="form-label">Số điện thoại *</label>
+                                    <input type="tel" class="form-control" id="ShipPhone" name="ShipPhone"
+                                           value="@(user != null ? user.DIENTHOAI : "")" required>
+                                    <div class="invalid-feedback">Vui lòng nhập số điện thoại</div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Địa chỉ giao hàng *</label>
+
+                                @if (hasSavedAddresses)
+                                {
+                                    <div class="border p-3 rounded-3 mb-3 bg-light">
+                                        <p class="fw-bold mb-2 text-primary">Chọn địa chỉ đã lưu:</p>
+
+                                        @foreach (var address in savedAddresses)
+                                        {
+                                            
+                                            string fullAddress = $"{address.DUONG}, {address.THANHPHO}, {address.TINH}";
+                                            bool isFirst = savedAddresses.IndexOf(address) == 0;
+
+                                            <div class="form-check mb-1">
+                                                <input class="form-check-input address-option" type="radio" name="addressOption"
+                                                       id="address_@address.DIACHIID" value="saved_@address.DIACHIID"
+                                                       data-address-value="@fullAddress" required @(isFirst ? "checked" : "")>
+                                                <label class="form-check-label" for="address_@address.DIACHIID">
+                                                    @fullAddress
+                                                    @if (isFirst)
+                                                    {<span class="badge bg-primary ms-2">Mặc định</span>}
+                                                </label>
+                                            </div>
+                                        }
+
+                                        <hr class="my-2">
+
+                                        <div class="form-check">
+                                            <input class="form-check-input address-option" type="radio" name="addressOption" id="address_new"
+                                                   value="new_address" required @(!isFirstAddressSelected ? "checked" : "")>
+                                            <label class="form-check-label fw-bold" for="address_new">
+                                                Hoặc nhập địa chỉ mới
+                                            </label>
+                                        </div>
+                                    </div>
+
+
+                                    <textarea class="form-control" id="ShipAddressManual"
+                                              rows="3" placeholder="Số nhà, tên đường, phường/xã, quận/huyện..."
+                                              style="@(isFirstAddressSelected ? "display:none;" : "")"></textarea>
+
+
+                                    <input type="hidden" id="ShipAddress" name="ShipAddress" required />
+                                }
+                                else
+                                {
+
+                                    <textarea class="form-control" id="ShipAddressManual" name="ShipAddress"
+                                              rows="3" required placeholder="Số nhà, tên đường, phường/xã, quận/huyện..."></textarea>
+
+                                    <input type="hidden" name="addressOption" value="new_address" />
+                                }
+
+                                <div class="invalid-feedback">Vui lòng chọn hoặc nhập địa chỉ giao hàng.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="Note" class="form-label">Ghi chú (tùy chọn)</label>
+                                <textarea class="form-control" id="Note" name="Note" rows="2" placeholder="Ví dụ: Giao giờ hành chính, gọi trước khi giao..."></textarea>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Phương thức thanh toán *</label>
+                                <div class="border p-3 rounded-3 bg-light">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input payment-method" type="radio" name="PaymentMethod"
+                                               id="payment_cod" value="COD" required checked>
+                                        <label class="form-check-label fw-bold" for="payment_cod">
+                                            <i class="bi bi-box-seam me-1"></i> Thanh toán khi nhận hàng (COD)
+                                        </label>
+                                        <p class="text-muted small ms-4 mb-0">Thanh toán bằng tiền mặt trực tiếp cho nhân viên giao hàng.</p>
+                                    </div>
+
+                                    <div class="form-check">
+                                        <input class="form-check-input payment-method" type="radio" name="PaymentMethod"
+                                               id="payment_transfer" value="Chuyển khoản">
+                                        <label class="form-check-label fw-bold" for="payment_transfer">
+                                            <i class="bi bi-bank me-1"></i> Chuyển khoản Ngân hàng
+                                        </label>
+                                        <p class="text-muted small ms-4 mb-0">Thanh toán trước qua ngân hàng. Đơn hàng sẽ được xử lý sau khi xác nhận thanh toán.</p>
+                                    </div>
+                                </div>
+                                <div class="invalid-feedback">Vui lòng chọn phương thức thanh toán.</div>
+                            </div>
+
+
+                            if (ViewBag.Error != null)
+                            {
+                                <div class="alert alert-danger">@ViewBag.Error</div>
+                            }
+
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                <i class="bi bi-credit-card me-2"></i>Xác nhận đặt hàng
+                            </button>
+                        }
+                    </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-lg-4">
+                                                        <div class="card shadow-sm">
+                                                            <div class="card-header bg-light">
+                                                                <h5 class="mb-0"><i class="bi bi-receipt me-2"></i>Tóm tắt đơn hàng</h5>
+                                                            </div>
+                                                            <div class="card-body">
+                                                                @foreach (var item in cart)
+                                                                {
+                                                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                                                        <div>
+                                                                            <h6 class="mb-0">@item.TENSP</h6>
+                                                                            <small class="text-muted">@item.SoLuong x @item.DonGia.ToString("N0")đ</small>
+                                                                        </div>
+                                                                        <span class="fw-bold">@((item.SoLuong * item.DonGia).ToString("N0"))đ</span>
+                                                                    </div>
+                                                                }
+                                                                <hr>
+                                                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                                                    <h5 class="mb-0">Tổng cộng:</h5>
+                                                                    <h4 class="mb-0 text-danger">@total.ToString("N0")đ</h4>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            }
+                                            else
+                                            {
+                                                <div class="text-center py-5">
+                                                    <div class="mb-4">
+                                                        <i class="bi bi-cart-x text-muted" style="font-size: 5rem;"></i>
+                                                    </div>
+                                                    <h3 class="text-muted">Giỏ hàng trống!</h3>
+                                                    <p class="text-muted mb-4">Bạn chưa có sản phẩm nào để thanh toán.</p>
+                                                    <a href="@Url.Action("Index", "Home")" class="btn btn-primary">Tiếp tục mua sắm</a>
+                                                </div>
+                                            }
+                                        </div>
+
+                                        @section scripts {
+                                        <script>
+                                            
+                                            (function () {
+                                                'use strict'
+                                                var forms = document.querySelectorAll('.needs-validation')
+                                                Array.prototype.slice.call(forms)
+                                                    .forEach(function (form) {
+                                                        form.addEventListener('submit', function (event) {
+                                                            if (!form.checkValidity()) {
+                                                                event.preventDefault()
+                                                                event.stopPropagation()
+                                                            }
+                                                            form.classList.add('was-validated')
+                                                        }, false)
+                                                    })
+                                            })()
+
+                                            
+                                            document.addEventListener('DOMContentLoaded', function () {
+                                                const addressOptions = document.querySelectorAll('input[name="addressOption"]');
+                                                const manualInput = document.getElementById('ShipAddressManual');
+                                                const finalAddressInput = document.getElementById('ShipAddress');
+
+                                                
+                                                if (!manualInput || !finalAddressInput) {
+                                                    
+                                                    return;
+                                                }
+
+                                                
+
+                                                
+                                                function handleAddressSelection() {
+                                                    const selectedRadio = document.querySelector('input[name="addressOption"]:checked');
+
+                                                    if (!selectedRadio) { return; }
+
+                                                    const selectedValue = selectedRadio.value;
+
+                                                    
+                                                    if (selectedValue === 'new_address') {
+                                                        manualInput.style.display = 'block';
+                                                        manualInput.setAttribute('required', 'required');
+
+                                                        manualInput.setAttribute('name', 'ShipAddress');
+                                                        finalAddressInput.removeAttribute('name');
+                                                        finalAddressInput.removeAttribute('required');
+
+                                                    }
+                                                    
+                                                    else if (selectedValue.startsWith('saved_')) {
+                                                        manualInput.style.display = 'none';
+                                                        manualInput.removeAttribute('required');
+                                                        manualInput.removeAttribute('name'); 
+                                                        const addressValue = selectedRadio.getAttribute('data-address-value');
+
+                                                        finalAddressInput.setAttribute('name', 'ShipAddress');
+                                                        finalAddressInput.setAttribute('required', 'required');
+                                                        finalAddressInput.value = addressValue; 
+                                                    }
+                                                }
+
+                                                manualInput.addEventListener('input', function() {
+                                                    const selectedRadio = document.querySelector('input[name="addressOption"]:checked');
+                                                    if (selectedRadio && selectedRadio.value === 'new_address') {
+                                                    }
+                                                });
+
+                                                addressOptions.forEach(radio => {
+                                                    radio.addEventListener('change', handleAddressSelection);
+                                                });
+
+                                                
+                                                handleAddressSelection();
+                                            });
+                                        </script>
+                                        }
