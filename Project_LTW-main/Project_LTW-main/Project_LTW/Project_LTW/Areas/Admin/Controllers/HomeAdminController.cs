@@ -1,27 +1,24 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Linq;
-using System.Web;
 using System.Web.Mvc;
-using System.Data.Entity;
-using Project_LTW.Areas.Admin.Controllers;
-
-
+using Project_LTW.Models;
 
 namespace Project_LTW.Areas.Admin.Controllers
 {
-    [CheckAdmin]
+    [CheckStaff] // Cả Admin và Staff đều vào được
     public class HomeAdminController : Controller
     {
-        // GET: Admin/HomeAdmin
-  
-            FashionWebEntities db = new FashionWebEntities();
+        FashionWebEntities db = new FashionWebEntities();
 
-        
-        // GET: Admin/Home
         public ActionResult Index()
         {
-            
+            // Kiểm tra role
+            var staff = Session["AdminUser"] as STAFF;
+            bool isAdmin = (staff != null && staff.CHUCVU == "Quản lý");
+
+            ViewBag.IsAdmin = isAdmin;
+
+            // Thống kê chung
             ViewBag.SoLuongSanPham = db.PRODUCTs.Count();
             ViewBag.DonHangMoi = db.ORDERS.Where(x => x.TRANGTHAI == "Chờ xử lý" || x.TRANGTHAI == "Chờ xác nhận").Count();
             ViewBag.SoLuongKhachHang = db.CUSTOMERs.Count();
@@ -29,12 +26,12 @@ namespace Project_LTW.Areas.Admin.Controllers
 
             return View();
         }
+
         public ActionResult Logout()
         {
-          
             Session["AdminUser"] = null;
-                     return RedirectToAction("Index", "Home", new { area = "" });
+            Session["MANV"] = null;
+            return RedirectToAction("Index", "Home", new { area = "" });
         }
-
     }
 }

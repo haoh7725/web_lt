@@ -11,7 +11,7 @@ using Project_LTW.Areas.Admin.Controllers;
 
 namespace Project_LTW.Areas.Admin.Controllers
 {
-    [CheckAdmin]
+    [CheckStaff]
     public class ProductController : Controller
     {
         // GET: Admin/Product
@@ -25,7 +25,7 @@ namespace Project_LTW.Areas.Admin.Controllers
 
         // Chức năng thêm mới SẢN PHẨM (CREATE)
 
-
+        [CheckAdmin]
         [HttpGet]
         public ActionResult Create()
         {
@@ -36,6 +36,7 @@ namespace Project_LTW.Areas.Admin.Controllers
 
 
         [HttpPost]
+        [CheckAdmin]
         [ValidateInput(false)]
         public ActionResult Create(PRODUCT model, HttpPostedFileBase UploadImage, string MainImageColor, List<HttpPostedFileBase> SubImageFiles, string[] SubImageColors, string strSIZE)
         {
@@ -162,6 +163,7 @@ namespace Project_LTW.Areas.Admin.Controllers
 
         
         [HttpGet]
+        [CheckAdmin]
         public ActionResult Edit(string id)
         {
 
@@ -185,6 +187,7 @@ namespace Project_LTW.Areas.Admin.Controllers
 
         [HttpPost]
         [ValidateInput(false)]
+        [CheckAdmin]
         public ActionResult Edit(
     PRODUCT model,
     HttpPostedFileBase UploadImage,
@@ -352,7 +355,7 @@ namespace Project_LTW.Areas.Admin.Controllers
 
 
         // 4. XÓA SẢN PHẨM
-
+        [CheckAdmin]
         public ActionResult Delete(string id)
         {
             var item = db.PRODUCTs.Find(id);

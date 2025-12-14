@@ -10,7 +10,7 @@ using Project_LTW.Areas.Admin.Controllers;
 
 namespace Project_LTW.Areas.Admin.Controllers
 {
-    [CheckAdmin] 
+    [CheckStaff] 
     public class OrderController : Controller
     {
         FashionWebEntities db = new FashionWebEntities();

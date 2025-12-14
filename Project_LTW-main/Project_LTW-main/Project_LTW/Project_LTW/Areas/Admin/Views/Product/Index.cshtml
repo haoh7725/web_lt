@@ -3,19 +3,42 @@
 @{
     ViewBag.Title = "Danh sách sản phẩm";
     Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+
+    // Kiểm tra quyền Admin
+    var staff = Session["AdminUser"] as Project_LTW.STAFF;
+    bool isAdmin = (staff != null && staff.CHUCVU == "Quản lý");
 }
 
 <div class="card shadow border-0">
     <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
         <h5 class="mb-0 fw-bold text-primary">DANH SÁCH SẢN PHẨM</h5>
-        <a href="@Url.Action("Create")" class="btn btn-success btn-sm">
-            <i class="bi bi-plus-lg"></i> Thêm mới
-        </a>
-        <a href="@Url.Action("CheckInventory")" class="btn btn-warning btn-sm ms-2">
-            <i class="bi bi-clipboard-data"></i> Kiểm tra tồn Kho (Cursor)
-        </a>
+        <div>
+            @if (isAdmin)
+            {
+                <a href="@Url.Action("Create")" class="btn btn-success btn-sm">
+                    <i class="bi bi-plus-lg"></i> Thêm mới
+                </a>
+                <a href="@Url.Action("CheckInventory")" class="btn btn-warning btn-sm ms-2">
+                    <i class="bi bi-clipboard-data"></i> Kiểm tra tồn Kho (Cursor)
+                </a>
+            }
+            else
+            {
+                <a href="@Url.Action("CheckInventory")" class="btn btn-warning btn-sm">
+                    <i class="bi bi-clipboard-data"></i> Kiểm tra tồn Kho (Cursor)
+                </a>
+            }
+        </div>
     </div>
     <div class="card-body">
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show">
+                @TempData["Error"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
         <table class="table table-hover align-middle">
             <thead class="table-light">
                 <tr>
@@ -31,7 +54,9 @@
                 {
                     <tr>
                         <td>
-                            <img src="@Url.Content("~/assets/" + item.HINHANHDAIDIEN)" style="width: 60px; height: 60px; object-fit: cover; border-radius: 5px;" />
+                            <img src="@Url.Content("~/assets/" + item.HINHANHDAIDIEN)"
+                                 style="width: 60px; height: 60px; object-fit: cover; border-radius: 5px;"
+                                 alt="@item.TENSANPHAM" />
                         </td>
                         <td class="fw-bold">@item.TENSANPHAM</td>
                         <td class="text-danger">@decimal.Parse(item.GIA.ToString()).ToString("N0") đ</td>
@@ -46,8 +71,24 @@
                             }
                         </td>
                         <td>
-                            <a href="@Url.Action("Edit", new { id = item.SANPHAMID.Trim() })" class="btn btn-primary btn-sm"><i class="bi bi-pencil"></i></a>
-                            <a href="@Url.Action("Delete", new { id = item.SANPHAMID.Trim() })" class="btn btn-danger btn-sm"><i class="bi bi-trash"></i></a>
+                            @if (isAdmin)
+                            {
+                                <a href="@Url.Action("Edit", new { id = item.SANPHAMID.Trim() })"
+                                   class="btn btn-primary btn-sm">
+                                    <i class="bi bi-pencil"></i> Sửa
+                                </a>
+                                <a href="@Url.Action("Delete", new { id = item.SANPHAMID.Trim() })"
+                                   class="btn btn-danger btn-sm"
+                                   onclick="return confirm('Bạn có chắc chắn muốn xóa sản phẩm @item.TENSANPHAM không?');">
+                                    <i class="bi bi-trash"></i> Xóa
+                                </a>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">
+                                    <i class="bi bi-eye"></i> Chỉ xem
+                                </span>
+                            }
                         </td>
                     </tr>
                 }

@@ -7,6 +7,7 @@ using Project_LTW.Models; // Đảm bảo namespace này đúng
 
 namespace Project_LTW.Areas.Admin.Controllers
 {
+    [CheckAdmin]
     public class StaffController : Controller
     {
         private FashionWebEntities db = new FashionWebEntities();

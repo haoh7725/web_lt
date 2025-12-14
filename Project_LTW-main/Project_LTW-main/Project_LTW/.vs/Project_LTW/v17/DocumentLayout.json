@@ -1,65 +1,109 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\",
+  "WorkspaceRootPath": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\downloads\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\views\\homeadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\views\\homeadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\controllers\\homeadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\controllers\\homeadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\controllers\\doanhthucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\controllers\\doanhthucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\areas\\admin\\controllers\\checkstaffattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\areas\\admin\\controllers\\checkstaffattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|c:\\users\\pc\\documents\\web_lt\\project_ltw-main\\project_ltw-main\\project_ltw\\project_ltw\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\user\\orderhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\user\\orderhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\views\\user\\orderhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\qlquanao.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\qlquanao.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\qlquanao.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\payment\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\payment\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\views\\payment\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\payment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\payment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\views\\payment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\project_ltw\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FB02C958-9BD5-4C29-BDC6-D230BAD49EC3}|Project_LTW\\Project_LTW.csproj|solutionrelative:project_ltw\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
@@ -70,7 +114,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -90,11 +134,154 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAwwFEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:58:08.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAswGEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:56:20.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAHIBAAAAAAAAAAAAAIoBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:16:50.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Views\\HomeAdmin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Views\\HomeAdmin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Views\\HomeAdmin\\Index.cshtml",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Views\\HomeAdmin\\Index.cshtml",
+              "ViewState": "AgIAALYAAAAAAAAAAAAswNgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:45:14.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAuwKsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:45:32.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwFMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:25:27.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeAdminController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:24:24.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:23:32.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DoanhThuController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\DoanhThuController.cs",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Controllers\\DoanhThuController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\DoanhThuController.cs",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Controllers\\DoanhThuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:24:12.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:13:52.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CheckStaffAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\CheckStaffAttribute.cs",
+              "RelativeDocumentMoniker": "Project_LTW\\Areas\\Admin\\Controllers\\CheckStaffAttribute.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Areas\\Admin\\Controllers\\CheckStaffAttribute.cs",
+              "RelativeToolTip": "Project_LTW\\Areas\\Admin\\Controllers\\CheckStaffAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:13:41.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "OrderHistory.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\User\\OrderHistory.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\User\\OrderHistory.cshtml",
               "RelativeDocumentMoniker": "Project_LTW\\Views\\User\\OrderHistory.cshtml",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\User\\OrderHistory.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\User\\OrderHistory.cshtml",
               "RelativeToolTip": "Project_LTW\\Views\\User\\OrderHistory.cshtml",
               "ViewState": "AgIAABgAAAAAAAAAAAAAwCEAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -102,11 +289,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 11,
               "Title": "PaymentController.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\PaymentController.cs",
               "RelativeDocumentMoniker": "Project_LTW\\Controllers\\PaymentController.cs",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\PaymentController.cs",
               "RelativeToolTip": "Project_LTW\\Controllers\\PaymentController.cs",
               "ViewState": "AgIAAL0AAAAAAAAAAAAqwNwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -115,11 +302,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 19,
               "Title": "ORDER.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\ORDER.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\ORDER.cs",
               "RelativeDocumentMoniker": "Project_LTW\\ORDER.cs",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\ORDER.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\ORDER.cs",
               "RelativeToolTip": "Project_LTW\\ORDER.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -127,11 +314,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 14,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Project_LTW\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Project_LTW\\Controllers\\HomeController.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAcwCoAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -139,11 +326,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 13,
               "Title": "Web.config",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Web.config",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Web.config",
               "RelativeDocumentMoniker": "Project_LTW\\Web.config",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Web.config",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Web.config",
               "RelativeToolTip": "Project_LTW\\Web.config",
               "ViewState": "AgIAAC0AAAAAAAAAAAAAAD4AAABsAgAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
@@ -152,11 +339,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 15,
               "Title": "UserController.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\UserController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "Project_LTW\\Controllers\\UserController.cs",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\UserController.cs",
               "RelativeToolTip": "Project_LTW\\Controllers\\UserController.cs",
               "ViewState": "AgIAAMkAAAAAAAAAAAAuwNQAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -164,11 +351,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 16,
               "Title": "QLQUANAO.Context.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\QLQUANAO.Context.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\QLQUANAO.Context.cs",
               "RelativeDocumentMoniker": "Project_LTW\\QLQUANAO.Context.cs",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\QLQUANAO.Context.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\QLQUANAO.Context.cs",
               "RelativeToolTip": "Project_LTW\\QLQUANAO.Context.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAADwAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -176,11 +363,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 17,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Home\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Project_LTW\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "Project_LTW\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -188,11 +375,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "CartController.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\CartController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\CartController.cs",
               "RelativeDocumentMoniker": "Project_LTW\\Controllers\\CartController.cs",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Controllers\\CartController.cs",
               "RelativeToolTip": "Project_LTW\\Controllers\\CartController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -200,11 +387,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 22,
               "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\User\\Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\User\\Login.cshtml",
               "RelativeDocumentMoniker": "Project_LTW\\Views\\User\\Login.cshtml",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\User\\Login.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\User\\Login.cshtml",
               "RelativeToolTip": "Project_LTW\\Views\\User\\Login.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -212,11 +399,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 20,
               "Title": "Success.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Payment\\Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Payment\\Success.cshtml",
               "RelativeDocumentMoniker": "Project_LTW\\Views\\Payment\\Success.cshtml",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Payment\\Success.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Payment\\Success.cshtml",
               "RelativeToolTip": "Project_LTW\\Views\\Payment\\Success.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -224,11 +411,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 23,
               "Title": "CartItem.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Models\\CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Models\\CartItem.cs",
               "RelativeDocumentMoniker": "Project_LTW\\Models\\CartItem.cs",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Models\\CartItem.cs",
               "RelativeToolTip": "Project_LTW\\Models\\CartItem.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAAywDAAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -236,11 +423,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 21,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Payment\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Payment\\Index.cshtml",
               "RelativeDocumentMoniker": "Project_LTW\\Views\\Payment\\Index.cshtml",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Payment\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Payment\\Index.cshtml",
               "RelativeToolTip": "Project_LTW\\Views\\Payment\\Index.cshtml",
               "ViewState": "AgIAAHgAAAAAAAAAAAAAAM0AAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -248,11 +435,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 24,
               "Title": "Cart.cs",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Models\\Cart.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Models\\Cart.cs",
               "RelativeDocumentMoniker": "Project_LTW\\Models\\Cart.cs",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Models\\Cart.cs",
               "RelativeToolTip": "Project_LTW\\Models\\Cart.cs",
               "ViewState": "AgIAADUAAAAAAAAAAAAIwFAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -260,11 +447,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 25,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Cart\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Cart\\Index.cshtml",
               "RelativeDocumentMoniker": "Project_LTW\\Views\\Cart\\Index.cshtml",
-              "ToolTip": "C:\\Users\\PC\\Downloads\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Documents\\web_lt\\Project_LTW-main\\Project_LTW-main\\Project_LTW\\Project_LTW\\Views\\Cart\\Index.cshtml",
               "RelativeToolTip": "Project_LTW\\Views\\Cart\\Index.cshtml",
               "ViewState": "AgIAAGYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",

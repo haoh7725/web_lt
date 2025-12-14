@@ -6,7 +6,7 @@ using Project_LTW.Models;
 
 namespace Project_LTW.Areas.Admin.Controllers
 {
-    [CheckAdmin]
+    [CheckStaff]
     public class DoanhThuController : Controller
     {
         FashionWebEntities db = new FashionWebEntities();

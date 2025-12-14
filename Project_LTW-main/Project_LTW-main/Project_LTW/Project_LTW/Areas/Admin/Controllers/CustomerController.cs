@@ -6,7 +6,7 @@ using System.Data.Entity;
 
 namespace Project_LTW.Areas.Admin.Controllers
 {
-    [CheckAdmin] 
+    [CheckStaff]
     public class CustomerController : Controller
     {
         FashionWebEntities db = new FashionWebEntities();
@@ -25,14 +25,15 @@ namespace Project_LTW.Areas.Admin.Controllers
         // 2. THÊM KHÁCH HÀNG - GET
  
         [HttpGet]
+        [CheckAdmin]
         public ActionResult Create()
         {
             return View();
         }
 
-   
+
         // 2. THÊM KHÁCH HÀNG - POST
-      
+        [CheckAdmin]
         [HttpPost]
         [ValidateAntiForgeryToken]
         public ActionResult Create(CUSTOMER model)
@@ -80,9 +81,9 @@ namespace Project_LTW.Areas.Admin.Controllers
             return View(model);
         }
 
-      
+
         // 3. CẬP NHẬT KHÁCH HÀNG - GET
-       
+        [CheckAdmin]
         [HttpGet]
         public ActionResult Edit(string id)
         {
@@ -105,9 +106,9 @@ namespace Project_LTW.Areas.Admin.Controllers
             return View(customer);
         }
 
-   
+
         // 3. CẬP NHẬT KHÁCH HÀNG - POST
-      
+        [CheckAdmin]
         [HttpPost]
         [ValidateAntiForgeryToken]
         public ActionResult Edit(CUSTOMER model)
@@ -166,8 +167,9 @@ namespace Project_LTW.Areas.Admin.Controllers
             return View(model);
         }
 
-    
+
         // 4. XÓA KHÁCH HÀNG
+        [CheckAdmin]
         public ActionResult Delete(string id)
         {
             if (string.IsNullOrEmpty(id))

@@ -1447,3 +1447,91 @@ COMMIT TRANSACTION;
 
 
 SELECT * FROM PRODUCT
+
+-- =============================================
+-- PHÂN QUYỀN CHO STAFF (Nhân viên)
+-- =============================================
+
+-- 1. XÓA QUYỀN CŨ (nếu có)
+IF EXISTS (SELECT * FROM sys.database_principals WHERE name = 'StaffRole')
+BEGIN
+    REVOKE ALL ON SCHEMA::dbo FROM StaffRole;
+END
+GO
+
+-- 2. TẠO LẠI ROLE (nếu chưa có)
+IF NOT EXISTS (SELECT * FROM sys.database_principals WHERE name = 'StaffRole')
+BEGIN
+    CREATE ROLE StaffRole;
+END
+GO
+
+-- =============================================
+-- A. QUYỀN XEM (SELECT) - Tra cứu thông tin
+-- =============================================
+GRANT SELECT ON PRODUCT TO StaffRole;
+GRANT SELECT ON PRODUCT_SIZE TO StaffRole;
+GRANT SELECT ON PRODUCT_COLOR TO StaffRole;
+GRANT SELECT ON PRODUCT_IMAGE TO StaffRole;
+GRANT SELECT ON CATEGORY TO StaffRole;
+GRANT SELECT ON ORDERS TO StaffRole;
+GRANT SELECT ON ORDERDETAIL TO StaffRole;
+GRANT SELECT ON PAYMENT TO StaffRole;
+GRANT SELECT ON CUSTOMER TO StaffRole;
+GRANT SELECT ON ADDRESS TO StaffRole;
+GO
+
+-- ⚠️ STAFF CHỈ XEM THÔNG TIN BẢN THÂN (không xem toàn bộ STAFF)
+-- Sẽ kiểm tra trong Controller
+GRANT SELECT ON STAFF TO StaffRole;
+GO
+
+-- =============================================
+-- B. QUYỀN CẬP NHẬT (UPDATE) - Xử lý đơn hàng
+-- =============================================
+-- Chỉ được sửa trạng thái đơn hàng và thanh toán
+GRANT UPDATE ON ORDERS TO StaffRole;
+GRANT UPDATE ON PAYMENT TO StaffRole;
+GO
+
+-- =============================================
+-- C. QUYỀN THỰC THI PROCEDURE
+-- =============================================
+-- Xử lý đơn hàng
+GRANT EXECUTE ON SP_HUYDONHANG TO StaffRole;
+GRANT EXECUTE ON SP_XACNHAN_THANHTOAN_TRANSACTION TO StaffRole;
+
+-- Xem báo cáo
+GRANT EXECUTE ON SP_KIEMTRATONKHO_CURSOR TO StaffRole;
+GRANT EXECUTE ON SP_PHANLOAI_SANPHAM_BANCHAY TO StaffRole;
+GRANT EXECUTE ON SP_THONGKEDOANHTHUTHEOTHANG TO StaffRole;
+GRANT EXECUTE ON SP_THONGKEDONHANGTHEOKHACHHANG TO StaffRole;
+GO
+
+-- =============================================
+-- D. CẤM CÁC QUYỀN NGUY HIỂM
+-- =============================================
+-- Không được thêm/xóa sản phẩm
+REVOKE INSERT, DELETE ON PRODUCT FROM StaffRole;
+REVOKE INSERT, DELETE ON PRODUCT_SIZE FROM StaffRole;
+REVOKE INSERT, DELETE ON PRODUCT_COLOR FROM StaffRole;
+REVOKE INSERT, DELETE ON PRODUCT_IMAGE FROM StaffRole;
+
+-- Không được thêm/xóa/sửa khách hàng
+REVOKE INSERT, UPDATE, DELETE ON CUSTOMER FROM StaffRole;
+REVOKE INSERT, UPDATE, DELETE ON ADDRESS FROM StaffRole;
+
+-- Không được thêm/xóa/sửa nhân viên
+REVOKE INSERT, UPDATE, DELETE ON STAFF FROM StaffRole;
+
+-- Không được thêm/xóa đơn hàng (chỉ được sửa trạng thái)
+REVOKE INSERT, DELETE ON ORDERS FROM StaffRole;
+REVOKE INSERT, UPDATE, DELETE ON ORDERDETAIL FROM StaffRole;
+
+-- Không được xóa thanh toán
+REVOKE INSERT, DELETE ON PAYMENT FROM StaffRole;
+GO
+
+PRINT N'✅ Đã cấp quyền cho StaffRole: XEM + CẬP NHẬT Đơn hàng + XEM Báo cáo';
+PRINT N'❌ CẤM: Thêm/Xóa Sản phẩm, Khách hàng, Nhân viên';
+GO
